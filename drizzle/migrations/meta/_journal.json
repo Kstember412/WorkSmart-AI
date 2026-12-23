@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798053778984,
+      "tag": "0000_create_outputs_and_chat_messages",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798053800486,
+      "tag": "0001_add_chat_threads",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798053943386,
+      "tag": "0002_create_profiles",
+      "breakpoints": true
+    }
+  ]
+}
