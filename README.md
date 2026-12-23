@@ -43,5 +43,5 @@ The application uses a green and black theme, with a black sidebar, white backgr
 5. Open the local link shown in the terminal in your browser.
 
 The live version of the application can also be opened from the published Lovable link submitted with this project.
+**Live website:** https://worksmart-ai-workspace.lovable.app
 
-The live version of the application can also be opened from the published Lovable link submitted with this project.
