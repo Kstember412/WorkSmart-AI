@@ -170,7 +170,7 @@ function ChatWindow({ threadId }: { threadId: string }) {
           ) : (
             list.map((message) => (
               <Message key={message.id} from={message.role}>
-                <MessageContent>
+                <MessageContent className="group-[.is-user]:bg-primary group-[.is-user]:text-primary-foreground">
                   {message.role === "assistant" ? (
                     <MessageResponse>{message.content}</MessageResponse>
                   ) : (

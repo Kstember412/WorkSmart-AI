@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## WorkSmart AI
+- All app pages live under `src/routes/_authenticated/` (client-rendered, gated by the session in `_authenticated.tsx`); `/`, `/auth` and `/reset-password` are public. Why: sign-in state lives in the browser.
+- AI calls go through `@lovable.dev/ai-gateway` on the server only: structured tools in `src/lib/ai.functions.ts` (server functions with `requireSupabaseAuth`), chat streaming in `src/routes/api/chat.ts` (bearer token checked in the handler). Why: keeps the key and prompts off the client and every call tied to a signed-in user.
+- Generated outputs are saved in `outputs` (one row per result, JSON content per tool); chat uses `chat_threads` + `chat_messages`; all are owner-only through RLS and read from the browser client.
+- Every tool page renders `<Disclaimer />` and builds on `ToolPage` + `useToolOutput`. Why: one place for the editable-output and save behaviour.

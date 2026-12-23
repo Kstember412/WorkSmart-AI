@@ -20,7 +20,7 @@ const getMotionComponent = (element: keyof JSX.IntrinsicElements) => {
     component = motion.create(element);
     motionComponentCache.set(element, component);
   }
-  return component;
+  return component as React.ComponentType<MotionHTMLProps>;
 };
 
 export interface TextShimmerProps {
